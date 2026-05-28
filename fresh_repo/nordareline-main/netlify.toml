@@ -1,0 +1,9 @@
+[build]
+  command = "npx -y tsx download_assets.ts && npx -y tsx download_video.ts && npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/api/proxy-papacambridge/*"
+  to = "/.netlify/functions/pdf?file=:splat"
+  status = 200
+  force = true

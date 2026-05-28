@@ -1,0 +1,6 @@
+{
+  "name": "MCQ Mate Checker",
+  "description": "Cambridge IGCSE & A-Level MCQ checking tool with real-time answer verification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
